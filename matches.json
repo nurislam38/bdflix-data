@@ -1,26 +1,70 @@
 {
   "channels": [
     {
-      "Match Title": "FIFA World Cup 2026 - Final [Server 1]",
+      "Match Title": "Bangladesh vs India - 1st T20I [Server 1]",
+      "Team 1 Name": "Bangladesh",
+      "Team 2 Name": "India",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "Live Now",
+      "Match Status": "live",
+      "Category": "Cricket",
+      "Stream URL": "https://ekusheyserver.com"
+    },
+    {
+      "Match Title": "Bangladesh vs India - 1st T20I [Server 2]",
+      "Team 1 Name": "Bangladesh",
+      "Team 2 Name": "India",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "Live Now",
+      "Match Status": "live",
+      "Category": "Cricket",
+      "Stream URL": "https://mux.dev"
+    },
+    {
+      "Match Title": "Real Madrid vs FC Barcelona - El Clasico [Server 1]",
+      "Team 1 Name": "Real Madrid",
+      "Team 2 Name": "Barcelona",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "Live Now",
+      "Match Status": "live",
+      "Category": "Football",
+      "Stream URL": "https://mux.dev"
+    },
+    {
+      "Match Title": "Argentina vs Brazil - International Friendly [Server 1]",
       "Team 1 Name": "Argentina",
       "Team 2 Name": "Brazil",
       "Team 1 Logo": "https://wikimedia.org",
       "Team 2 Logo": "https://wikimedia.org",
-      "Start Time": "8:00 PM 18-12-2026",
-      "Match Status": "live",
+      "Start Time": "9:00 PM 19-12-2026",
+      "Match Status": "upcoming",
       "Category": "Football",
       "Stream URL": "https://ekusheyserver.com"
     },
     {
-      "Match Title": "FIFA World Cup 2026 - Final [Server 2]",
-      "Team 1 Name": "Argentina",
-      "Team 2 Name": "Brazil",
+      "Match Title": "Australia vs England - ODI Series [Server 1]",
+      "Team 1 Name": "Australia",
+      "Team 2 Name": "England",
       "Team 1 Logo": "https://wikimedia.org",
       "Team 2 Logo": "https://wikimedia.org",
-      "Start Time": "8:00 PM 18-12-2026",
-      "Match Status": "live",
+      "Start Time": "2:30 PM 20-12-2026",
+      "Match Status": "upcoming",
+      "Category": "Cricket",
+      "Stream URL": "https://mux.dev"
+    },
+    {
+      "Match Title": "Manchester City vs Liverpool - Premier League [Server 1]",
+      "Team 1 Name": "Man City",
+      "Team 2 Name": "Liverpool",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "10:00 PM 21-12-2026",
+      "Match Status": "upcoming",
       "Category": "Football",
-      "Stream URL": "https://example.com"
+      "Stream URL": "https://ekusheyserver.com"
     }
   ]
 }

@@ -23,17 +23,6 @@
       "Stream URL": "https://mux.dev"
     },
     {
-      "Match Title": "Real Madrid vs FC Barcelona - El Clasico [Server 1]",
-      "Team 1 Name": "Real Madrid",
-      "Team 2 Name": "Barcelona",
-      "Team 1 Logo": "https://wikimedia.org",
-      "Team 2 Logo": "https://wikimedia.org",
-      "Start Time": "Live Now",
-      "Match Status": "live",
-      "Category": "Football",
-      "Stream URL": "https://mux.dev"
-    },
-    {
       "Match Title": "Argentina vs Brazil - International Friendly [Server 1]",
       "Team 1 Name": "Argentina",
       "Team 2 Name": "Brazil",
@@ -43,28 +32,48 @@
       "Match Status": "upcoming",
       "Category": "Football",
       "Stream URL": "https://ekusheyserver.com"
+    }
+  ],
+  "liveTV": [
+    {
+      "name": "Ekushey TV",
+      "logoUrl": "https://wikimedia.org",
+      "servers": [
+        { "name": "Server 1 (HD)", "url": "https://ekusheyserver.com" },
+        { "name": "Server 2 (Backup)", "url": "https://mux.dev" }
+      ]
     },
     {
-      "Match Title": "Australia vs England - ODI Series [Server 1]",
-      "Team 1 Name": "Australia",
-      "Team 2 Name": "England",
-      "Team 1 Logo": "https://wikimedia.org",
-      "Team 2 Logo": "https://wikimedia.org",
-      "Start Time": "2:30 PM 20-12-2026",
-      "Match Status": "upcoming",
-      "Category": "Cricket",
-      "Stream URL": "https://mux.dev"
+      "name": "Somoy TV",
+      "logoUrl": "https://wikimedia.org",
+      "servers": [
+        { "name": "Server 1", "url": "https://mux.dev" }
+      ]
     },
     {
-      "Match Title": "Manchester City vs Liverpool - Premier League [Server 1]",
-      "Team 1 Name": "Man City",
-      "Team 2 Name": "Liverpool",
-      "Team 1 Logo": "https://wikimedia.org",
-      "Team 2 Logo": "https://wikimedia.org",
-      "Start Time": "10:00 PM 21-12-2026",
-      "Match Status": "upcoming",
-      "Category": "Football",
-      "Stream URL": "https://ekusheyserver.com"
+      "name": "Jamuna TV",
+      "logoUrl": "https://wikimedia.org",
+      "servers": [
+        { "name": "Server 1", "url": "https://mux.dev" }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "title": "Big Buck Bunny (HD)",
+      "categoryName": "Animation",
+      "thumbnailUrl": "https://wikimedia.org",
+      "servers": [
+        { "name": "Watch HD (MP4)", "url": "https://googleapis.com" }
+      ]
+    },
+    {
+      "title": "Sintel - Fantasy Action",
+      "categoryName": "Action / Fantasy",
+      "thumbnailUrl": "https://wikimedia.org",
+      "servers": [
+        { "name": "Server 1", "url": "https://googleapis.com" }
+      ]
     }
   ]
 }

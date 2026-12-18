@@ -1,0 +1,26 @@
+{
+  "channels": [
+    {
+      "Match Title": "FIFA World Cup 2026 - Final [Server 1]",
+      "Team 1 Name": "Argentina",
+      "Team 2 Name": "Brazil",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "8:00 PM 18-12-2026",
+      "Match Status": "live",
+      "Category": "Football",
+      "Stream URL": "https://ekusheyserver.com"
+    },
+    {
+      "Match Title": "FIFA World Cup 2026 - Final [Server 2]",
+      "Team 1 Name": "Argentina",
+      "Team 2 Name": "Brazil",
+      "Team 1 Logo": "https://wikimedia.org",
+      "Team 2 Logo": "https://wikimedia.org",
+      "Start Time": "8:00 PM 18-12-2026",
+      "Match Status": "live",
+      "Category": "Football",
+      "Stream URL": "https://example.com"
+    }
+  ]
+}
